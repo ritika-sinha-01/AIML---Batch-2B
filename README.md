@@ -77,6 +77,5 @@ A document search-and-chat interface running 100% locally on consumer hardware.
 ---
 
 ## 👩‍💻 Author
-**Dhanuj Vardhan Goyal**  
+**Ritika Sinha**  
 *B.Tech CSE (AI & ML)*  
-* GitHub: [@dhanujvardhan](https://github.com/dhanujvardhan)
